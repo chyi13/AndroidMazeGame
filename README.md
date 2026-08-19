@@ -1,5 +1,7 @@
+
+
 # AndroidMazeGame
-3D maze game based on Android OpenGLES
+3D maze game based on Android OpenGL ES 2.0
 User can use gesture to rotate the view and use joystick pad to move around.
 
 # Game Demo
